@@ -1,0 +1,401 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dfc_csv_sanitizer
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 08:01+0000\n"
+"PO-Revision-Date: 2026-12-13 08:01+0000\n"
+"Last-Translator: Deftcrest\n"
+"Language-Team: vi\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.module.module,description:base.module_dfc_csv_sanitizer
+msgid ""
+"=======================\n"
+"Excel Barcode Sanitizer\n"
+"=======================\n"
+"\n"
+"Checks a product spreadsheet before import: restores lost leading zeros (xlsx), flags scientific-notation barcodes (csv), validates EAN/UPC check digits, finds duplicates in the file and in Odoo, and exports a clean xlsx.\n"
+"\n"
+"Usage: Inventory > Products > Sanitize Product File.\n"
+"\n"
+"Reading the exported workbook\n"
+"------------------------------\n"
+"\n"
+"**Clean** retains all source rows, including those that need manual correction.\n"
+"**Report** lists individual findings. When a row has an error or warning, **Review**\n"
+"groups its findings beside the source row number and the cleaned values.\n"
+"Check these rows against the original data before importing. Rounded barcodes in\n"
+"scientific notation cannot be reliably reconstructed.\n"
+"\n"
+"Supported versions: Odoo 18.0, 19.0, 20.0 (Community and Enterprise). Not available on Odoo Online.\n"
+msgstr ""
+"=======================\n"
+"Excel Barcode Sanitizer\n"
+"=======================\n"
+"\n"
+"Kiểm tra SKU trùng, mã vạch mất số 0 và GTIN sai trong Excel, CSV. Xuất các dòng cần xem lại.\n"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Already in Odoo"
+msgstr "Đã có trong Odoo"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__barcode_column
+msgid "Barcode Column"
+msgstr "Cột mã vạch"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.module.module,summary:base.module_dfc_csv_sanitizer
+msgid ""
+"Check Excel and CSV product files for duplicate SKUs, lost barcode zeros and"
+" invalid GTINs. Export flagged rows for review."
+msgstr ""
+"Kiểm tra SKU trùng, mã vạch mất số 0 và GTIN sai trong Excel, CSV. Xuất các "
+"dòng cần xem lại."
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Check another file"
+msgstr "Kiểm tra tệp khác"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Check file"
+msgstr "Kiểm tra tệp"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid ""
+"Checks barcodes and SKUs for spreadsheet damage before you import.\n"
+"                        Read-only: nothing in Odoo is changed."
+msgstr "Kiểm tra mã vạch và SKU trước khi nhập. Dữ liệu Odoo được giữ nguyên."
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Clean file"
+msgstr "Tệp đã làm sạch"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__value
+msgid "Clean value"
+msgstr "Giá trị đã làm sạch"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Close"
+msgstr "Đóng"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__column
+msgid "Column"
+msgstr "Cột"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Column '%s' not found in the file header."
+msgstr "Không tìm thấy cột “%s” trong tiêu đề."
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__create_uid
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__create_uid
+msgid "Created by"
+msgstr "Người tạo"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__create_date
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__create_date
+msgid "Created on"
+msgstr "Ngày tạo"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__display_name
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Duplicate in file"
+msgstr "Trùng trong tệp"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__error
+msgid "Error"
+msgstr "Lỗi"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__error_count
+msgid "Error Count"
+msgstr "Số lỗi"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Errors (fix in source file)"
+msgstr "Lỗi (sửa trong tệp gốc)"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model,name:dfc_csv_sanitizer.model_dfc_sanitizer_wizard
+msgid "Excel / CSV barcode sanitizer"
+msgstr "Kiểm tra mã vạch Excel và CSV"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.module.module,shortdesc:base.module_dfc_csv_sanitizer
+msgid "Excel Barcode Sanitizer"
+msgstr "Excel Barcode Sanitizer"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__file
+msgid "File"
+msgstr "Tệp"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__filename
+msgid "Filename"
+msgstr "Tên tệp"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__fixed
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Fixed"
+msgstr "Đã sửa"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__fixed_count
+msgid "Fixed Count"
+msgstr "Số ô đã sửa"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,help:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__sku_column
+msgid ""
+"Header of the SKU / internal reference column. Detected automatically when "
+"empty."
+msgstr "Tiêu đề cột SKU hoặc mã nội bộ. Để trống để tự nhận diện."
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,help:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__barcode_column
+msgid "Header of the barcode column. Detected automatically when empty."
+msgstr "Tiêu đề cột mã vạch. Để trống để tự nhận diện."
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__id
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__info
+msgid "Info"
+msgstr "Thông tin"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Invalid check digit"
+msgstr "Sai chữ số kiểm tra"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__issues
+msgid "Issue codes"
+msgstr "Mã vấn đề"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__issues_label
+msgid "Issues"
+msgstr "Vấn đề"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__write_uid
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Người cập nhật cuối"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__write_date
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__write_date
+msgid "Last Updated on"
+msgstr "Lần cập nhật cuối"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Leading zero restored"
+msgstr "Đã khôi phục số 0 đầu"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__line_ids
+msgid "Line"
+msgstr "Dòng"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid ""
+"Need to update existing products by SKU or barcode, with a preview and undo?\n"
+"                        See Bulk Product Upsert by the same publisher."
+msgstr ""
+"Để cập nhật sản phẩm theo SKU hoặc mã vạch kèm xem trước và hoàn tác, hãy "
+"xem Bulk Product Upsert của cùng nhà phát triển."
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "No barcode or SKU column found. Enter the column header manually."
+msgstr "Không tìm thấy cột mã vạch hoặc SKU. Hãy nhập tên cột."
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid ""
+"Open the Review sheet before importing. The Clean sheet still includes "
+"flagged rows."
+msgstr ""
+"Mở trang Review trước khi nhập. Trang Clean vẫn chứa các dòng có cảnh báo "
+"hoặc lỗi."
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__original
+msgid "Original"
+msgstr "Giá trị gốc"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Please upload an .xlsx or .csv file."
+msgstr "Vui lòng tải lên tệp .xlsx hoặc .csv."
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Possible missing leading zero"
+msgstr "Có thể thiếu số 0 ở đầu"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Removed .0"
+msgstr "Đã bỏ đuôi .0"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_wizard__state__report
+msgid "Report"
+msgstr "Báo cáo"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__result_file
+msgid "Result File"
+msgstr "Tệp kết quả"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__result_filename
+msgid "Result Filename"
+msgstr "Tên tệp kết quả"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__row
+msgid "Row"
+msgstr "Dòng"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__row_count
+msgid "Row Count"
+msgstr "Số dòng"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Rows checked"
+msgstr "Số dòng đã kiểm tra"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__sku_column
+msgid "SKU column"
+msgstr "Cột SKU"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.ui.menu,name:dfc_csv_sanitizer.dfc_sanitizer_menu
+msgid "Sanitize Product File"
+msgstr "Kiểm tra tệp sản phẩm"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.actions.act_window,name:dfc_csv_sanitizer.dfc_sanitizer_wizard_action
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Sanitize product file"
+msgstr "Kiểm tra tệp sản phẩm"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model,name:dfc_csv_sanitizer.model_dfc_sanitizer_line
+msgid "Sanitizer finding"
+msgstr "Kết quả kiểm tra"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Scientific notation (not recoverable)"
+msgstr "Dạng khoa học (không thể khôi phục)"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__severity
+msgid "Severity"
+msgstr "Mức độ"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__severity_order
+msgid "Severity Order"
+msgstr "Thứ tự mức độ"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Spaces removed"
+msgstr "Đã bỏ khoảng trắng"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__state
+msgid "State"
+msgstr "Trạng thái"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "The file has no data rows."
+msgstr "Tệp không có dòng dữ liệu."
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_wizard__state__upload
+msgid "Upload"
+msgstr "Tải lên"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__warning
+msgid "Warning"
+msgstr "Cảnh báo"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__warning_count
+msgid "Warning Count"
+msgstr "Số cảnh báo"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Warnings"
+msgstr "Cảnh báo"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__wizard_id
+msgid "Wizard"
+msgstr "Trình hướng dẫn"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "auto-detect"
+msgstr "tự nhận diện"

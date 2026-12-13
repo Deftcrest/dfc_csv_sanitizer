@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Inventory administrators get the import tools automatically. -->
+    <record id="stock.group_stock_manager" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('dfc_core.group_import_manager'))]"/>
+    </record>
+</odoo>
