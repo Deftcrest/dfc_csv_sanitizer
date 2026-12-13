@@ -1,0 +1,28 @@
+name: Module release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+concurrency: release-${{ github.ref }}
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check tag and package pinned builds
+        run: |
+          test "$GITHUB_REF_NAME" = "v$(jq -r .version release.json)"
+          test "${GITHUB_REPOSITORY#*/}" = "$(jq -r .module release.json)"
+          git merge-base --is-ancestor HEAD origin/main
+          python .github/archives.py
+          (cd packages && sha256sum -c SHA256SUMS.txt)
+      - name: Publish verified archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" packages/*.zip packages/*.txt \
+            --verify-tag --title "$(jq -r .name release.json) $GITHUB_REF_NAME" --notes-file RELEASE.md
