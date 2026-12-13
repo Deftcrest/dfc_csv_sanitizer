@@ -2,10 +2,10 @@
   "module": "dfc_csv_sanitizer",
   "name": "Excel Barcode Sanitizer",
   "license": "LGPL-3",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "commits": {
-    "18.0": "147a6e23cf42f3320e52379890314db5315f916a",
-    "19.0": "1a1f89d5369c2d95bf77402e211a7244f1285743",
-    "20.0": "274e5e0c78e311c3f4270ede9815346751887c12"
+    "18.0": "af82d20fab5cd7c36175f221690b4c2191103a36",
+    "19.0": "d21c2864e2835addb2886fbf4862995fa6fa5ab0",
+    "20.0": "8203ad22d11de733c01dcc111cf38acb3dd69986"
   }
 }
