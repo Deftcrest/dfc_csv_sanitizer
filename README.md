@@ -1,6 +1,6 @@
 # Excel Barcode Sanitizer
 
-**Free · LGPL-3 · v0.1.4**
+**Free · LGPL-3 · v0.1.5**
 
 Check Excel and CSV product files for duplicate SKUs, lost barcode zeros and invalid GTINs. Export flagged rows for review.
 

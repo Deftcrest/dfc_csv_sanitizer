@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Animated cover image and a buyer's guide section on the Odoo Apps page: what you get, who it fits and what it does not do. No functional change.
+
 ## 0.1.4
 
 - Redesigned the Odoo Apps description with a worked example, illustrated steps and clearer installation guidance. Pricing and functionality are unchanged.
