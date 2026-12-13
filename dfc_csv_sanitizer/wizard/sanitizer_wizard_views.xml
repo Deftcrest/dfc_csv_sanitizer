@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="dfc_sanitizer_wizard_form" model="ir.ui.view">
+        <field name="name">dfc.sanitizer.wizard.form</field>
+        <field name="model">dfc.sanitizer.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Sanitize product file">
+                <field name="state" invisible="1"/>
+                <group invisible="state != 'upload'">
+                    <p colspan="2" class="text-muted">
+                        Checks barcodes and SKUs for spreadsheet damage before you import.
+                        Read-only: nothing in Odoo is changed.
+                    </p>
+                    <field name="file" filename="filename"/>
+                    <field name="filename" invisible="1"/>
+                    <field name="barcode_column" placeholder="auto-detect"/>
+                    <field name="sku_column" placeholder="auto-detect"/>
+                </group>
+                <group invisible="state != 'report'">
+                    <group>
+                        <field name="row_count" string="Rows checked"/>
+                        <field name="fixed_count" string="Fixed"/>
+                    </group>
+                    <group>
+                        <field name="warning_count" string="Warnings"/>
+                        <field name="error_count" string="Errors (fix in source file)"/>
+                    </group>
+                    <p colspan="2" class="text-warning" invisible="not error_count and not warning_count">
+                        Open the Review sheet before importing. The Clean sheet still includes flagged rows.
+                    </p>
+                    <field name="result_filename" invisible="1"/>
+                    <field name="result_file" filename="result_filename" string="Clean file" colspan="2"/>
+                    <field name="line_ids" nolabel="1" colspan="2" readonly="1">
+                        <list decoration-danger="severity == 'error'" decoration-warning="severity == 'warning'" decoration-success="severity == 'fixed'" decoration-muted="severity == 'info'">
+                            <field name="row"/>
+                            <field name="column"/>
+                            <field name="original"/>
+                            <field name="value"/>
+                            <field name="issues_label"/>
+                            <field name="issues" column_invisible="1"/>
+                            <field name="severity"/>
+                        </list>
+                    </field>
+                    <p colspan="2" class="text-muted">
+                        Need to update existing products by SKU or barcode, with a preview and undo?
+                        See Bulk Product Upsert by the same publisher.
+                    </p>
+                </group>
+                <footer>
+                    <button name="action_analyze" type="object" string="Check file" class="btn-primary" invisible="state != 'upload'"/>
+                    <button name="action_restart" type="object" string="Check another file" invisible="state != 'report'"/>
+                    <button special="cancel" string="Close"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="dfc_sanitizer_wizard_action" model="ir.actions.act_window">
+        <field name="name">Sanitize product file</field>
+        <field name="res_model">dfc.sanitizer.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="dfc_sanitizer_menu"
+              name="Sanitize Product File"
+              parent="stock.menu_stock_inventory_control"
+              action="dfc_sanitizer_wizard_action"
+              groups="dfc_core.group_import_manager"
+              sequence="90"/>
+</odoo>

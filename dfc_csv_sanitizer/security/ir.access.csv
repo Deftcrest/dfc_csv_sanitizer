@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_dfc_sanitizer_wizard,dfc.sanitizer.wizard,dfc.sanitizer.wizard,dfc_core.group_import_manager,crud,
+access_dfc_sanitizer_line,dfc.sanitizer.line,dfc.sanitizer.line,dfc_core.group_import_manager,crud,
