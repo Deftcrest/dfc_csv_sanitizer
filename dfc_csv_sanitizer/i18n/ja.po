@@ -1,0 +1,396 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dfc_csv_sanitizer
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 08:01+0000\n"
+"PO-Revision-Date: 2026-12-13 08:01+0000\n"
+"Last-Translator: Deftcrest\n"
+"Language-Team: ja\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.module.module,description:base.module_dfc_csv_sanitizer
+msgid ""
+"=======================\n"
+"Excel Barcode Sanitizer\n"
+"=======================\n"
+"\n"
+"Checks a product spreadsheet before import: restores lost leading zeros (xlsx), flags scientific-notation barcodes (csv), validates EAN/UPC check digits, finds duplicates in the file and in Odoo, and exports a clean xlsx.\n"
+"\n"
+"Usage: Inventory > Products > Sanitize Product File.\n"
+"\n"
+"Reading the exported workbook\n"
+"------------------------------\n"
+"\n"
+"**Clean** retains all source rows, including those that need manual correction.\n"
+"**Report** lists individual findings. When a row has an error or warning, **Review**\n"
+"groups its findings beside the source row number and the cleaned values.\n"
+"Check these rows against the original data before importing. Rounded barcodes in\n"
+"scientific notation cannot be reliably reconstructed.\n"
+"\n"
+"Supported versions: Odoo 18.0, 19.0, 20.0 (Community and Enterprise). Not available on Odoo Online.\n"
+msgstr ""
+"=======================\n"
+"Excel Barcode Sanitizer\n"
+"=======================\n"
+"\n"
+"Excel と CSV の SKU 重複、先頭のゼロの欠落、GTIN の誤りを検出し、対象行を出力します。\n"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Already in Odoo"
+msgstr "Odoo に登録済み"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__barcode_column
+msgid "Barcode Column"
+msgstr "バーコード列"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.module.module,summary:base.module_dfc_csv_sanitizer
+msgid ""
+"Check Excel and CSV product files for duplicate SKUs, lost barcode zeros and"
+" invalid GTINs. Export flagged rows for review."
+msgstr "Excel と CSV の SKU 重複、先頭のゼロの欠落、GTIN の誤りを検出し、対象行を出力します。"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Check another file"
+msgstr "別のファイルを確認"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Check file"
+msgstr "ファイルを確認"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid ""
+"Checks barcodes and SKUs for spreadsheet damage before you import.\n"
+"                        Read-only: nothing in Odoo is changed."
+msgstr "取込前にバーコードと SKU を確認します。Odoo のデータは変更されません。"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Clean file"
+msgstr "補正済みファイル"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__value
+msgid "Clean value"
+msgstr "補正後の値"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Close"
+msgstr "閉じる"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__column
+msgid "Column"
+msgstr "列"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Column '%s' not found in the file header."
+msgstr "見出しに列「%s」がありません。"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__create_uid
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__create_uid
+msgid "Created by"
+msgstr "作成者"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__create_date
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__create_date
+msgid "Created on"
+msgstr "作成日時"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__display_name
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__display_name
+msgid "Display Name"
+msgstr "表示名"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Duplicate in file"
+msgstr "ファイル内で重複"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__error
+msgid "Error"
+msgstr "エラー"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__error_count
+msgid "Error Count"
+msgstr "エラー件数"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Errors (fix in source file)"
+msgstr "エラー（元ファイルで修正）"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model,name:dfc_csv_sanitizer.model_dfc_sanitizer_wizard
+msgid "Excel / CSV barcode sanitizer"
+msgstr "Excel・CSV バーコード検証"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.module.module,shortdesc:base.module_dfc_csv_sanitizer
+msgid "Excel Barcode Sanitizer"
+msgstr "Excel Barcode Sanitizer"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__file
+msgid "File"
+msgstr "ファイル"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__filename
+msgid "Filename"
+msgstr "ファイル名"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__fixed
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Fixed"
+msgstr "修正済み"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__fixed_count
+msgid "Fixed Count"
+msgstr "修正件数"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,help:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__sku_column
+msgid ""
+"Header of the SKU / internal reference column. Detected automatically when "
+"empty."
+msgstr "SKU・内部参照の列名です。空欄なら自動検出します。"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,help:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__barcode_column
+msgid "Header of the barcode column. Detected automatically when empty."
+msgstr "バーコードの列名です。空欄なら自動検出します。"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__id
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__info
+msgid "Info"
+msgstr "情報"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Invalid check digit"
+msgstr "チェックデジットが無効です"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__issues
+msgid "Issue codes"
+msgstr "問題コード"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__issues_label
+msgid "Issues"
+msgstr "問題点"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__write_uid
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__write_uid
+msgid "Last Updated by"
+msgstr "最終更新者"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__write_date
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__write_date
+msgid "Last Updated on"
+msgstr "最終更新日時"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Leading zero restored"
+msgstr "先頭のゼロを復元"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__line_ids
+msgid "Line"
+msgstr "明細"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid ""
+"Need to update existing products by SKU or barcode, with a preview and undo?\n"
+"                        See Bulk Product Upsert by the same publisher."
+msgstr ""
+"SKU またはバーコードで既存商品を更新する場合は、プレビューと取り消しに対応した同じ提供元の Bulk Product Upsert をご覧ください。"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "No barcode or SKU column found. Enter the column header manually."
+msgstr "バーコード列または SKU 列がありません。見出しを入力してください。"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid ""
+"Open the Review sheet before importing. The Clean sheet still includes "
+"flagged rows."
+msgstr "取込前に Review シートを確認してください。Clean シートにも指摘のある行が含まれます。"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__original
+msgid "Original"
+msgstr "元の値"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Please upload an .xlsx or .csv file."
+msgstr ".xlsx または .csv ファイルをアップロードしてください。"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Possible missing leading zero"
+msgstr "先頭のゼロが欠落している可能性があります"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Removed .0"
+msgstr "末尾の .0 を削除"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_wizard__state__report
+msgid "Report"
+msgstr "レポート"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__result_file
+msgid "Result File"
+msgstr "結果ファイル"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__result_filename
+msgid "Result Filename"
+msgstr "結果ファイル名"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__row
+msgid "Row"
+msgstr "行"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__row_count
+msgid "Row Count"
+msgstr "行数"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Rows checked"
+msgstr "確認した行数"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__sku_column
+msgid "SKU column"
+msgstr "SKU 列"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.ui.menu,name:dfc_csv_sanitizer.dfc_sanitizer_menu
+msgid "Sanitize Product File"
+msgstr "商品ファイルを確認"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.actions.act_window,name:dfc_csv_sanitizer.dfc_sanitizer_wizard_action
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Sanitize product file"
+msgstr "商品ファイルを確認"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model,name:dfc_csv_sanitizer.model_dfc_sanitizer_line
+msgid "Sanitizer finding"
+msgstr "検証結果"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Scientific notation (not recoverable)"
+msgstr "指数表記（復元不可）"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__severity
+msgid "Severity"
+msgstr "重大度"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__severity_order
+msgid "Severity Order"
+msgstr "重大度の順序"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "Spaces removed"
+msgstr "空白を削除"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__state
+msgid "State"
+msgstr "状態"
+
+#. module: dfc_csv_sanitizer
+#. odoo-python
+#: code:addons/dfc_csv_sanitizer/wizard/sanitizer_wizard.py:0
+msgid "The file has no data rows."
+msgstr "ファイルにデータ行がありません。"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_wizard__state__upload
+msgid "Upload"
+msgstr "アップロード"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields.selection,name:dfc_csv_sanitizer.selection__dfc_sanitizer_line__severity__warning
+msgid "Warning"
+msgstr "警告"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_wizard__warning_count
+msgid "Warning Count"
+msgstr "警告件数"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "Warnings"
+msgstr "警告"
+
+#. module: dfc_csv_sanitizer
+#: model:ir.model.fields,field_description:dfc_csv_sanitizer.field_dfc_sanitizer_line__wizard_id
+msgid "Wizard"
+msgstr "ウィザード"
+
+#. module: dfc_csv_sanitizer
+#: model_terms:ir.ui.view,arch_db:dfc_csv_sanitizer.dfc_sanitizer_wizard_form
+msgid "auto-detect"
+msgstr "自動検出"

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_dfc_sanitizer_wizard,dfc.sanitizer.wizard,model_dfc_sanitizer_wizard,dfc_core.group_import_manager,1,1,1,1
+access_dfc_sanitizer_line,dfc.sanitizer.line,model_dfc_sanitizer_line,dfc_core.group_import_manager,1,1,1,1
