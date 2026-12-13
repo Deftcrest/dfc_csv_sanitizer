@@ -1,34 +1,64 @@
-<section class="container" style="max-width:1000px;margin:0 auto;color:#16283D;font-family:'Segoe UI',Arial,sans-serif;font-size:17px">
-<div style="background-color:#102138;padding:36px 30px;border-radius:12px;margin-bottom:28px">
-<p style="color:#A7EBDD;font-weight:bold;font-size:14px">EXCEL BARCODE SANITIZER &nbsp; / &nbsp; ODOO 18 &#183; 19 &#183; 20</p>
-<h1 style="font-size:34px;font-weight:700;color:#FFFFFF;margin:12px 0">Check barcodes and SKUs before an Odoo import</h1>
-<p style="color:#DBE8F7;font-size:19px;margin:0">Find duplicate identifiers, invalid check digits and barcodes rounded by Excel. Download an annotated workbook while your product catalogue stays unchanged.</p>
+<section class="container px-0" style="max-width:1040px;margin:0 auto;color:#16283D;font-family:Arial,sans-serif;font-size:17px">
+<div class="p-3 p-lg-5" style="background-color:#102138;border-radius:20px;margin-bottom:24px">
+<div class="row align-items-center">
+<div class="col-lg-7 py-3">
+<div class="d-flex align-items-center"><img src="icon.png" alt="" width="44" height="44" style="border-radius:10px"/>
+<b style="color:#68E1C0;font-size:13px;margin-left:12px">DEFTCREST &nbsp; / &nbsp; EXCEL BARCODE SANITIZER</b></div>
+<h1 style="font-size:34px;font-weight:700;color:#FFFFFF;margin:21px 0 14px">Check barcodes before Excel errors reach Odoo</h1>
+<p style="color:#DCE6F4;font-size:18px;margin-bottom:22px">Find duplicate SKUs, check GTIN digits and repair leading zeros where the data supports it. Review the results in a downloadable workbook.</p>
+<span style="color:#FFFFFF;border:1px solid #647993;border-radius:24px;padding:6px 13px;font-size:14px">Odoo 18 &#183; 19 &#183; 20</span>
 </div>
-<h2 style="margin:32px 0 12px;color:#056657;font-weight:700;font-size:24px">1. Select a product file</h2>
+<div class="col-lg-5 py-3">
+<div style="background-color:#FFFFFF;border-radius:16px;padding:18px">
+<p style="color:#52627C;font-size:12px;font-weight:700;margin-bottom:14px">SAMPLE  /  BARCODE CHECK</p>
+<div style="background-color:#E5F8F2;border-radius:10px;padding:14px;color:#066555">
+<b style="font-size:25px;color:#066555">5.90123E+12</b><br/><span style="font-size:15px">Verify the original digits with your supplier.</span></div>
+<div class="row mx-0 align-items-start" style="margin-top:16px"><div class="col-4 text-center px-1"><b style="font-size:26px;color:#066555">15</b><br/><span style="font-size:13px;color:#41516A">Rows checked</span></div><div class="col-4 text-center px-1"><b style="font-size:26px;color:#066555">2</b><br/><span style="font-size:13px;color:#41516A">Cells fixed</span></div><div class="col-4 text-center px-1"><b style="font-size:26px;color:#066555">4</b><br/><span style="font-size:13px;color:#41516A">Warnings</span></div></div>
+</div></div></div></div>
+<section style="padding:24px 0">
+<span style="background-color:#E5F8F2;color:#066555;font-size:13px;font-weight:700;border-radius:6px;padding:6px 12px">STEP 01</span>
+<h2 style="margin:16px 0 12px;color:#102138;font-weight:700;font-size:26px">Select a product file</h2>
 <p>Go to <b>Inventory &#8594; Products &#8594; Sanitize Product File</b>. Upload CSV or XLSX with column headers in the first row. The wizard recognizes common names such as SKU, Internal Reference, Barcode and EAN. For a custom name, enter the exact header in the matching field.</p>
-<figure style="margin:20px 0 26px">
+<figure class="p-2 p-md-3" style="margin:20px 0 0;background-color:#F1F5F9;border-radius:14px">
 <img class="img-fluid" src="barcode-file-upload.png" alt="Odoo file checker with a CSV selected and automatic SKU and barcode detection" style="width:100%;height:auto;border:1px solid #CFDDE8;border-radius:8px"/>
 <figcaption style="font-size:15px;color:#425875;margin-top:8px">Leave both column fields empty for automatic detection, then select Check file.</figcaption>
 </figure>
-<h2 style="margin:32px 0 12px;color:#056657;font-weight:700;font-size:24px">2. Check leading zeros and duplicates</h2>
+</section>
+<section style="padding:24px 0">
+<span style="background-color:#E5F8F2;color:#066555;font-size:13px;font-weight:700;border-radius:6px;padding:6px 12px">STEP 02</span>
+<h2 style="margin:16px 0 12px;color:#102138;font-weight:700;font-size:26px">Check leading zeros and duplicates</h2>
 <p>The checker uses valid codes in the column to infer a likely length. It pads a shorter barcode only when the result passes validation. It also checks EAN-8, UPC-A, EAN-13 and GTIN-14 check digits. It never guesses a missing SKU prefix.</p>
-<figure style="margin:20px 0 26px">
+<figure class="p-2 p-md-3" style="margin:20px 0 0;background-color:#F1F5F9;border-radius:14px">
 <img class="img-fluid" src="screenshot_sanitizer.png" alt="Excel barcode report showing two fixes and four warnings in 15 rows" style="width:100%;height:auto;border:1px solid #CFDDE8;border-radius:8px"/>
 <figcaption style="font-size:15px;color:#425875;margin-top:8px">In this sample, two cells were fixed. Check the four warnings before importing. Counts refer to findings and can overlap on one row.</figcaption>
 </figure>
-<h2 style="margin:32px 0 12px;color:#056657;font-weight:700;font-size:24px">3. Resolve damaged values at the source</h2>
+</section>
+<section style="padding:24px 0">
+<span style="background-color:#E5F8F2;color:#066555;font-size:13px;font-weight:700;border-radius:6px;padding:6px 12px">STEP 03</span>
+<h2 style="margin:16px 0 12px;color:#102138;font-weight:700;font-size:26px">Resolve damaged values at the source</h2>
 <p>Scientific notation such as <code>5.90123E+12</code> may hide lost digits. Request the original identifier from the supplier. An existing barcode in Odoo is informational and may indicate an intended update.</p>
-<figure style="margin:20px 0 26px">
+<figure class="p-2 p-md-3" style="margin:20px 0 0;background-color:#F1F5F9;border-radius:14px">
 <img class="img-fluid" src="barcode-review-errors.png" alt="Odoo flags scientific notation on source rows 5 and 9 in a ten-row CSV" style="width:100%;height:auto;border:1px solid #CFDDE8;border-radius:8px"/>
 <figcaption style="font-size:15px;color:#425875;margin-top:8px">The two rounded values look identical. Do not merge their products based on this file.</figcaption>
 </figure>
-<h2 style="margin:32px 0 12px;color:#056657;font-weight:700;font-size:24px">4. Download the checked workbook</h2>
+</section>
+<section style="padding:24px 0">
+<span style="background-color:#E5F8F2;color:#066555;font-size:13px;font-weight:700;border-radius:6px;padding:6px 12px">STEP 04</span>
+<h2 style="margin:16px 0 12px;color:#102138;font-weight:700;font-size:26px">Download the checked workbook</h2>
 <p>Select the file ending in <code>_clean.xlsx</code>. <b>Clean</b> keeps all rows and stores key columns as text. <b>Report</b> lists individual findings. <b>Review</b> groups errors and warnings by source row when any exist.</p>
-<div style="background-color:#F0F6FA;border-left:4px solid #056657;padding:15px 18px;margin:18px 0"><b>Before import</b> &nbsp; Correct unresolved rows in the source, select Check another file and repeat. A Clean sheet can still contain flagged records.</div>
-<h2 style="margin:32px 0 12px;color:#056657;font-weight:700;font-size:24px">Frequently asked questions</h2>
-<p><b>Will this update my products?</b><br/>No. The wizard reads accessible barcode matches, including archived products. You decide when and how to import.</p>
-<p><b>Can I restore every lost zero?</b><br/>No. Mixed code lengths or too few valid examples can make automatic repair unreliable. Compare with the original catalogue.</p>
-<p><b>What if the workbook cannot be opened?</b><br/>Open the original in a spreadsheet editor and save a fresh XLSX. Put the product data on the first worksheet.</p>
-<h2 style="margin:32px 0 12px;color:#056657;font-weight:700;font-size:24px">Installation and compatibility</h2>
+<div style="background-color:#E5F8F2;border-left:4px solid #066555;padding:15px 18px;margin:18px 0"><b>Before import</b> &nbsp; Correct unresolved rows in the source, select Check another file and repeat. A Clean sheet can still contain flagged records.</div>
+</section>
+<section style="padding:24px 0">
+<span style="background-color:#E5F8F2;color:#066555;font-size:13px;font-weight:700;border-radius:6px;padding:6px 12px">FAQ</span>
+<h2 style="margin:16px 0 12px;color:#102138;font-weight:700;font-size:26px">Frequently asked questions</h2>
+<p style="padding:17px 0;border-bottom:1px solid #DCE4ED;margin:0"><b style="color:#066555">Will this update my products?</b><br/>No. The wizard reads accessible barcode matches, including archived products. You decide when and how to import.</p>
+<p style="padding:17px 0;border-bottom:1px solid #DCE4ED;margin:0"><b style="color:#066555">Can I restore every lost zero?</b><br/>No. Mixed code lengths or too few valid examples can make automatic repair unreliable. Compare with the original catalogue.</p>
+<p style="padding:17px 0;border-bottom:1px solid #DCE4ED;margin:0"><b style="color:#066555">What if the workbook cannot be opened?</b><br/>Open the original in a spreadsheet editor and save a fresh XLSX. Put the product data on the first worksheet.</p>
+</section>
+<section style="padding:24px 0">
+<span style="background-color:#E5F8F2;color:#066555;font-size:13px;font-weight:700;border-radius:6px;padding:6px 12px">SETUP</span>
+<h2 style="margin:16px 0 12px;color:#102138;font-weight:700;font-size:26px">Installation and compatibility</h2>
 <p><b>Dependencies</b> &nbsp; Deftcrest Core and Inventory<br/><b>License</b> &nbsp; LGPL-3<br/>Choose the release for your Odoo major version. Community 18, 19 and 20 have been tested. The screenshots show Community 20 with sample records. Verify Enterprise configurations in staging. Use Odoo.sh or a self-hosted installation with custom add-ons.</p>
-<p><b>Support</b> &nbsp; Use the Support tab on this page. We reply within 12 hours, 7 days a week.</p></section>
+<p><b>Support</b> &nbsp; Use the Support tab on this page. We reply within 12 hours, 7 days a week.</p>
+</section>
+</section>
