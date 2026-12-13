@@ -1,7 +1,7 @@
 {
     "name": "Excel Barcode Sanitizer",
     "summary": "Check Excel and CSV product files for duplicate SKUs, lost barcode zeros and invalid GTINs. Export flagged rows for review.",
-    "version": "20.0.0.1.3",  # rewritten per Odoo version by tools/build_release.py
+    "version": "20.0.0.1.4",  # rewritten per Odoo version by tools/build_release.py
     "category": "Warehouse",
     "author": "Deftcrest",
     "website": "https://deftcrest.com",
